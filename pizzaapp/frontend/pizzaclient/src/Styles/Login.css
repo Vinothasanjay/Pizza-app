@@ -1,0 +1,19 @@
+.logout-btn {
+  background-color: #eb8594;        /* Soft pink/red */
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(255, 107, 129, 0.5);
+  transition: background-color 0.3s ease;
+  margin-top: 4px;            
+  height: 30px;
+  width: 75px;
+  display: flex;
+  justify-content: center;   /* Horizontal alignment */
+  align-items: center;
+}
+
+.logout-btn:hover {
+  background-color: #f63c71;       /* Lighter pink on hover */
+}
